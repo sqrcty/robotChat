@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/obra/superpowers",
+  "version": "7.0.2",
+  "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "deployedAt": "2026-11-29",
+  "deployedBy": "DeepSeek Harness (desktop profile)",
+  "target": ".dsh/skills",
+  "skills": 15,
+  "migratedFrom": "shop-super/.dsh/skills (byte-identical vendored copy)",
+  "adaptations": [
+    "Stripped the 'superpowers:' skill-name prefix from Markdown files so references resolve to DSH's bare kebab-case skill ids.",
+    "Added .dsh/skills/using-superpowers/references/dsh-tools.md and listed it under Platform Adaptation in using-superpowers/SKILL.md.",
+    "Replaced upstream's SessionStart hook bootstrap with the project AGENTS.md instruction to load using-superpowers first.",
+    "Upstream hooks/, commands/, plugin manifests, tests/, and docs/ were not deployed; only skills/ is used.",
+    "Migrated from the shop-super project byte-for-byte; shop-super's project-specific docs/superpowers specs were intentionally not carried over."
+  ]
+}
